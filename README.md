@@ -22,5 +22,5 @@ mvn compile exec:java
 
 ## Скриншоты
 
-![Консоль](screenshots/console.png)
+![Консоль](screenshots/console.jpg)
 ![Диаграмма](screenshots/chart_avg_students.png)
